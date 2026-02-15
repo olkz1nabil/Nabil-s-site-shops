@@ -1,0 +1,218 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Nabil's Site Shop | Past Works</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        :root {
+            --bg: #000000;
+            --primary: #ffffff;
+            --accent: #ff0000; 
+            --gray: #555555;
+            --dark-red: #330000;
+        }
+
+        /* --- HARD LOCK: NO SCROLLING --- */
+        html, body {
+            height: 100%;
+            overflow: hidden;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg);
+            color: var(--primary);
+            font-family: "Courier New", Courier, monospace;
+            text-transform: uppercase;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            padding: 30px 50px;
+            box-sizing: border-box;
+        }
+
+        header {
+            border-bottom: 2px solid var(--accent);
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+        }
+
+        h1 {
+            font-size: clamp(1.5rem, 4vw, 3rem);
+            margin: 0;
+            font-weight: 900;
+            color: var(--primary);
+        }
+
+        .back-btn {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: bold;
+            border: 1px solid var(--accent);
+            padding: 5px 15px;
+            font-size: 0.8rem;
+            transition: 0.3s;
+        }
+
+        .back-btn:hover {
+            background: var(--accent);
+            color: white;
+        }
+
+        .container {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        /* --- BIG DATA INFO --- */
+        .info-section {
+            margin-bottom: 10px;
+        }
+
+        .section-label {
+            color: var(--accent);
+            font-size: 0.9rem;
+            font-weight: bold;
+            margin-bottom: 5px;
+            display: block;
+        }
+
+        .text-body {
+            font-size: clamp(1rem, 2vw, 1.4rem);
+            font-weight: 600;
+            line-height: 1.2;
+            max-width: 1000px;
+            color: var(--primary);
+        }
+
+        /* --- MASSIVE PROJECT LIST --- */
+        .project-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .project-entry {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+            border-left: 5px solid var(--accent);
+            background: linear-gradient(90deg, var(--dark-red) 0%, transparent 100%);
+            text-decoration: none;
+            color: var(--primary);
+            transition: 0.2s;
+        }
+
+        .project-entry:hover {
+            transform: scale(1.02);
+            background: var(--accent);
+        }
+
+        .project-name {
+            font-size: clamp(1.5rem, 5vw, 2.5rem);
+            font-weight: 900;
+        }
+
+        .view-tag {
+            font-size: 1rem;
+            border: 1px solid var(--primary);
+            padding: 5px 10px;
+        }
+
+        /* --- CLICKABLE FOOTNOTE BAR --- */
+        .footnote-bar {
+            background-color: var(--accent);
+            color: #fff;
+            padding: 20px;
+            text-decoration: none;
+            display: flex;
+            flex-direction: column;
+            transition: 0.3s;
+        }
+
+        .footnote-bar:hover {
+            filter: brightness(1.2);
+            padding-left: 40px;
+        }
+
+        .footnote-bar h3 {
+            margin: 0;
+            font-size: 1.5rem;
+            font-weight: 900;
+        }
+
+        .footnote-bar p {
+            margin: 5px 0 0 0;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+
+        footer {
+            margin-top: 10px;
+            font-size: 0.7rem;
+            color: var(--gray);
+            display: flex;
+            justify-content: space-between;
+        }
+
+        @media (max-width: 600px) {
+            body { padding: 15px; }
+            .project-name { font-size: 1.2rem; }
+            .footnote-bar h3 { font-size: 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>PAST_WORKS.LOG</h1>
+    <a href="index.html" class="back-btn">< RETURN_HOME</a>
+</header>
+
+<div class="container">
+    <div class="info-section">
+        <span class="section-label">[ 01_DATABASE_INFO ]</span>
+        <div class="text-body">
+            THIS IS A LIVE RECORD OF ALL WEBSITES DESIGNED AND DEVELOPED BY NABIL. I KEEP THIS DATABASE UPDATED WHENEVER A NEW SITE IS COMPLETED TO SHOWCASE MY LATEST WORK AND UI STANDARDS.
+        </div>
+    </div>
+
+    <div class="project-list">
+        <span class="section-label">[ 02_LIVE_PROJECTS ]</span>
+        
+        <a href="https://olkz1nabil.github.io/Zyn-Shop/index.html" target="_blank" class="project-entry">
+            <span class="project-name">ZYN SHOP</span>
+            <span class="view-tag">VIEW_LIVE ></span>
+        </a>
+
+        <a href="https://olkz1nabil.github.io/Uyn-Shop/index.html" target="_blank" class="project-entry">
+            <span class="project-name">UYN SHOP</span>
+            <span class="view-tag">VIEW_LIVE ></span>
+        </a>
+
+        <a href="https://olkz1nabil.github.io/Moon_Shop/index.html" target="_blank" class="project-entry">
+            <span class="project-name">MOON SHOP</span>
+            <span class="view-tag">VIEW_LIVE ></span>
+        </a>
+    </div>
+
+    <a href="https://discord.com/users/1362722998561275966" target="_blank" class="footnote-bar">
+        <h3>[ 03_SYSTEM_NOTICE ] CUSTOM BUILDS ONLY</h3>
+        <p>EVERY PROJECT LISTED ABOVE IS FULLY CUSTOM. CLICK HERE TO DM ME ON DISCORD AND START YOUR COMMISSION.</p>
+    </a>
+
+    <footer>
+        <span>// END OF FILE //</span>
+        <span>DATABASE_ACTIVE_2026</span>
+    </footer>
+</div>
+
+</body>
+</html>

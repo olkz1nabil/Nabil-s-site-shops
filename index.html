@@ -1,0 +1,206 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Nabil's Site Shop</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        :root {
+            --bg: #000000;
+            --primary: #ffffff;
+            --accent: #ff0000; 
+            --gray: #555555;
+            --discord: #5865F2;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--primary);
+            font-family: "Courier New", Courier, monospace;
+            margin: 0;
+            padding: 40px;
+            line-height: 1.6;
+            text-transform: uppercase;
+        }
+
+        header {
+            margin-bottom: 60px;
+            border-bottom: 1px solid var(--gray);
+            padding-bottom: 20px;
+        }
+
+        h1 {
+            font-size: clamp(1.5rem, 6vw, 3.5rem);
+            margin: 0;
+            letter-spacing: -1px;
+            font-weight: 900;
+        }
+
+        .container {
+            max-width: 900px;
+        }
+
+        .section-label {
+            color: var(--accent);
+            font-size: 0.8rem;
+            font-weight: bold;
+            display: block;
+            margin-top: 40px;
+            margin-bottom: 15px;
+        }
+
+        .text-body {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            max-width: 700px;
+        }
+
+        /* --- INTERACTIVE LINKS --- */
+        .big-link {
+            font-size: 1.8rem;
+            font-weight: 900;
+            color: var(--primary);
+            text-decoration: none;
+            display: block;
+            margin-bottom: 10px;
+            transition: 0.2s;
+            cursor: pointer;
+        }
+
+        .big-link:hover {
+            color: var(--accent);
+            padding-left: 10px;
+        }
+
+        .sub-text {
+            font-size: 0.8rem;
+            color: var(--gray);
+            vertical-align: middle;
+            margin-left: 10px;
+        }
+
+        .discord-server-link {
+            color: var(--discord);
+            font-weight: bold;
+            text-decoration: underline;
+        }
+
+        /* --- PAYMENTS --- */
+        .payment-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-bottom: 40px;
+        }
+
+        .tag {
+            border: 1px solid var(--primary);
+            padding: 5px 15px;
+            font-size: 0.8rem;
+        }
+
+        /* --- PAST WORKS (SINGLE LINK) --- */
+        .works-trigger {
+            font-size: 2rem;
+            font-weight: 900;
+            color: var(--primary);
+            text-decoration: none;
+            border: 1px solid var(--primary);
+            padding: 20px;
+            display: inline-block;
+            transition: 0.3s;
+        }
+
+        .works-trigger:hover {
+            background: var(--primary);
+            color: var(--bg);
+        }
+
+        /* --- NOTIFICATION POPUP --- */
+        #toast {
+            visibility: hidden;
+            min-width: 200px;
+            background-color: var(--accent);
+            color: #fff;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            z-index: 1;
+            bottom: 30px;
+            left: 30px;
+            font-size: 0.8rem;
+        }
+
+        #toast.show {
+            visibility: visible;
+            animation: fadein 0.5s, fadeout 0.5s 2.5s;
+        }
+
+        @keyframes fadein { from {bottom: 0; opacity: 0;} to {bottom: 30px; opacity: 1;} }
+        @keyframes fadeout { from {bottom: 30px; opacity: 1;} to {bottom: 0; opacity: 0;} }
+
+        @media (max-width: 600px) {
+            body { padding: 20px; }
+            .big-link { font-size: 1.2rem; }
+            .works-trigger { font-size: 1.2rem; width: 100%; box-sizing: border-box; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>NABIL'S SITE SHOP</h1>
+    <div style="color: var(--gray); font-size: 0.8rem; margin-top: 5px;">SERVICE_STATUS: ACTIVE // DEV: OLKZ_00</div>
+</header>
+
+<div class="container">
+    <span class="section-label">[ 01_ABOUT ]</span>
+    <div class="text-body">
+        I create custom, high-end websites for personal portfolios, Roblox groups, and shopfronts. Everything is built to your exact specifications.
+    </div>
+
+    <span class="section-label">[ 02_ORDER_COMMISSION ]</span>
+    <a href="https://discord.com/users/1362722998561275966" target="_blank" class="big-link" id="copyHandle">
+        DM @olkz_00 <span class="sub-text">(CLICK TO ADD)</span>
+    </a>
+    <div class="text-body">
+        JOIN THE HUB: <a href="https://discord.gg/6KenJzmVZX" class="discord-server-link">DISCORD.GG/6KenJzmVZX</a>
+    </div>
+
+    <span class="section-label">[ 03_PAYMENT_METHODS ]</span>
+    <div class="payment-row">
+        <span class="tag">ROBUX</span>
+        <span class="tag">ROBLOX ACCOUNTS</span>
+        <span class="tag">DISCORD NITRO</span>
+        <span class="tag">IN-GAME ITEMS</span>
+    </div>
+
+    <span class="section-label">[ 04_PORTFOLIO ]</span>
+    <a href="Portfolio.html" class="works-trigger">
+        VIEW PAST WORKS >
+    </a>
+</div>
+
+<div id="toast">ID COPIED TO CLIPBOARD</div>
+
+<footer style="margin-top: 80px; font-size: 0.7rem; color: var(--gray);">
+    // END OF FILE // NABILS_SITE_SHOP_2026
+</footer>
+
+<script>
+    document.getElementById('copyHandle').addEventListener('click', function(e) {
+        const el = document.createElement('textarea');
+        el.value = 'olkz_00';
+        document.body.appendChild(el);
+        el.select();
+        document.execCommand('copy');
+        document.body.removeChild(el);
+
+        const toast = document.getElementById("toast");
+        toast.className = "show";
+        setTimeout(function(){ toast.className = toast.className.replace("show", ""); }, 3000);
+    });
+</script>
+
+</body>
+</html>
